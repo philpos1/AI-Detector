@@ -1,0 +1,22 @@
+field,meaning,type
+file,Original CIFAKE file name,text
+new_file,File name in train.zip / test.zip (official split + original name),text
+split,Official CIFAKE split: train or test,text
+final_split,"Split used for modeling: train (90%) or test (10%), random; removed = dropped in cleaning",text
+label,"Target: 0 = REAL, 1 = FAKE (AI-generated)",integer
+label_name,REAL or FAKE,text
+width / height,Image size in pixels (expected 32 x 32),integer
+mode,Color type (RGB expected),text
+file_bytes,File size on disk,integer
+qtable,ID of the JPEG compression settings,text
+md5,Fingerprint of exact pixels; used to find exact duplicates,text
+phash,Look-alike fingerprint; used to find look-alikes and keep them on one side,text
+exact_dup / label_conflict,True = removed in cleaning,boolean
+train.zip,"train/REAL, train/FAKE: 32x32 RGB images",folder
+test.zip,"test/<version>/REAL and /FAKE; versions: original, crop, resize, noise, jpeg, blur",folder
+new_photos_32.zip,New photos center-cropped to 32x32 RGB PNG; test only,folder
+SOURCE,"Real: CIFAR-10 (Krizhevsky & Hinton, 2009). Fake: Stable Diffusion 1.4 (Bird & Lotfi, 2024)",
+LICENSE,MIT,
+ACCESS DATE,11/09/26,
+DATASET VERSION,Version 3,
+KNOWN LIMITS,32x32 only; one generator (SD 1.4); 10 object classes; no people,

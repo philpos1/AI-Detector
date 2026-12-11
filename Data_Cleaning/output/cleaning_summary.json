@@ -1,0 +1,34 @@
+{
+  "dataset": "CIFAKE (Kaggle: birdy654/cifake-real-and-ai-generated-synthetic-images)",
+  "images_before_cleaning": 120000,
+  "broken_files": 0,
+  "not_32x32": 0,
+  "not_rgb": 0,
+  "exact_duplicates_removed": 1336,
+  "label_conflicts_removed": 0,
+  "lookalike_groups_kept_together": 19,
+  "official_train_images_with_lookalike_in_official_test": 381,
+  "images_after_cleaning": 118664,
+  "split_method": "all images pooled; random 90% train / 10% test; stratified by label; look-alike groups kept on one side",
+  "final_counts": {
+    "test": {
+      "FAKE": 5867,
+      "REAL": 5999
+    },
+    "train": {
+      "FAKE": 52797,
+      "REAL": 54001
+    }
+  },
+  "test_versions": {
+    "original": "unchanged",
+    "crop": "center 75% then back to 32x32",
+    "resize": "down to 16x16 then back to 32x32",
+    "noise": "Gaussian noise, std 10 (0-255 scale)",
+    "jpeg": "JPEG quality 50",
+    "blur": "Gaussian blur radius 1.0"
+  },
+  "file_size_only_auroc": 0.515,
+  "random_seed": 42,
+  "done_by_deming": "validation split from train; NumPy conversion and normalization for each model"
+}
