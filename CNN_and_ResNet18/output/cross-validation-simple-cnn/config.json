@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "n_folds": 5,
+  "epochs": 30,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.1,
+  "channels": [
+    16,
+    32
+  ],
+  "hidden_units": 64,
+  "hflip_prob": 0.5,
+  "label_smoothing": 0.05,
+  "grad_clip": 1.0,
+  "ema_decay": 0.999,
+  "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "n_images": 106798,
+  "n_real": 54001,
+  "n_fake": 52797,
+  "train_augmentation": "random horizontal flip (p=0.5)",
+  "checkpoint_rule": "lowest validation loss, EMA weights",
+  "ema_warmup": "decay after n updates = min(ema_decay, (1 + n) / (10 + n))"
+}
